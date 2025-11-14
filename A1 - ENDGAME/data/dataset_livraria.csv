@@ -1,0 +1,16 @@
+Tema_Principal,Regiao_Filial,Idioma,Preco_Unitario,Num_Funcionarios,Avaliacao_Media,Vendas_Mensais,Classificacao_Sucesso,Latitude,Longitude
+T.I.,Zona Norte,Português,75.25,10,4.5,1250,Médio,-23.5012,-46.5987
+Ficção,Centro,Inglês,120.90,15,4.9,1850,Alto,-23.5345,-46.6301
+Negócios,Online,Português,45.50,3,3.8,1120,Médio,-23.5678,-46.6543
+História,Zona Sul,Espanhol,98.75,8,4.1,1450,Médio,-23.5890,-46.6025
+Infantil,Centro,Português,35.00,20,5.0,2200,Alto,-23.5211,-46.6455
+Outro,Zona Norte,Inglês,145.99,5,3.1,550,Baixo,-23.5150,-46.6780
+T.I.,Online,Português,60.00,12,4.7,1800,Alto,-23.5432,-46.6123
+Ficção,Zona Sul,Espanhol,88.20,7,4.3,1650,Alto,-23.5765,-46.6234
+Negócios,Centro,Inglês,110.50,18,3.5,950,Médio,-23.5555,-46.6400
+Infantil,Zona Norte,Português,22.45,14,4.8,1100,Médio,-23.5099,-46.6099
+Outro,Online,Português,95.10,6,4.0,1400,Médio,-23.5601,-46.6501
+História,Centro,Inglês,55.65,11,4.6,1750,Alto,-23.5410,-46.6350
+T.I.,Zona Sul,Português,130.00,4,3.9,780,Baixo,-23.5700,-46.6100
+Ficção,Online,Espanhol,70.00,9,4.4,1950,Alto,-23.5505,-46.6600
+Negócios,Zona Norte,Português,105.00,16,3.7,850,Médio,-23.5122,-46.6850
